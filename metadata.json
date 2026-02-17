@@ -1,0 +1,8 @@
+{
+  "name": "AcademiaGen - Ebook & Slide Assistant",
+  "description": "A high-level academic assistant for generating structured ebooks and scientific presentations with AI-powered content preservation and expansion.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
